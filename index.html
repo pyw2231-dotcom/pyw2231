@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모코커피 | 20년 로스터리 카페</title>
+<meta name="description" content="20년째 직접 로스팅하는 로스터리 카페 모코커피. 핸드드립과 신선한 원두를 만나보세요.">
+<meta property="og:title" content="모코커피 | 20년 로스터리 카페">
+<meta property="og:description" content="직접 볶은 신선한 원두와 정성스러운 핸드드립">
+<style>
+  :root {
+    --bg: #f7f2ea;
+    --paper: #fffdf9;
+    --ink: #2b211b;
+    --muted: #6f6158;
+    --accent: #8a4b2a;
+    --line: #e4d9cb;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 22px; }
+
+  header.hero {
+    background: linear-gradient(160deg, #3a2a21 0%, #5a3a28 100%);
+    color: #f7efe4;
+    padding: 72px 0 64px;
+    text-align: center;
+  }
+  .hero .since { letter-spacing: .3em; font-size: 13px; opacity: .8; }
+  .hero h1 { font-size: 44px; margin: 10px 0 14px; letter-spacing: .05em; }
+  .hero p { font-size: 17px; opacity: .92; }
+  .hero .cta { margin-top: 28px; display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 13px 22px; border-radius: 999px;
+    text-decoration: none; font-weight: 700; font-size: 15px;
+  }
+  .btn.kakao { background: #fee500; color: #191600; }
+  .btn.ghost { border: 1px solid rgba(255,255,255,.5); color: #fff; }
+
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 24px; margin-bottom: 8px; }
+  .eyebrow { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: .12em; }
+  .lead { color: var(--muted); margin-bottom: 26px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 20px;
+  }
+  .card h3 { font-size: 17px; margin-bottom: 6px; }
+  .card p { color: var(--muted); font-size: 15px; }
+  .num { font-size: 30px; font-weight: 800; color: var(--accent); line-height: 1.2; }
+
+  .beans { list-style: none; }
+  .beans li {
+    display: flex; justify-content: space-between; gap: 12px;
+    padding: 14px 0; border-bottom: 1px dashed var(--line);
+  }
+  .beans li:last-child { border-bottom: 0; }
+  .beans .name { font-weight: 700; }
+  .beans .note { color: var(--muted); font-size: 14px; }
+  .beans .price { white-space: nowrap; font-weight: 700; }
+
+  .info dl { display: grid; grid-template-columns: 90px 1fr; row-gap: 12px; }
+  .info dt { color: var(--muted); }
+  .info dd { font-weight: 600; }
+
+  .notice {
+    margin-top: 18px; background: #fff4e3; border: 1px solid #f0dcb8;
+    border-radius: 12px; padding: 14px 16px; font-size: 14px; color: #6b4a1f;
+  }
+
+  footer { text-align: center; padding: 40px 0 60px; color: var(--muted); font-size: 13px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="since">ROASTERY CAFE · 20 YEARS</div>
+    <h1>모코커피</h1>
+    <p>20년째, 매일 직접 볶습니다.<br>신선한 원두와 정성 담은 핸드드립 한 잔.</p>
+    <div class="cta">
+      <!-- 카카오톡 채널 주소로 바꿔주세요 -->
+      <a class="btn kakao" href="https://pf.kakao.com/">카카오톡 채널 추가</a>
+      <a class="btn ghost" href="#beans">원두 보기</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="eyebrow">OUR STORY</div>
+      <h2>로스터가 직접 운영하는 카페</h2>
+      <p class="lead">원두 선별부터 로스팅, 추출까지 한 사람이 책임집니다.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="num">20년</div>
+          <h3>한 자리 로스팅</h3>
+          <p>20년 동안 쌓은 경험으로 원두마다 맞는 배전도를 찾습니다.</p>
+        </div>
+        <div class="card">
+          <div class="num">2.5kg</div>
+          <h3>하스가란티 로스터</h3>
+          <p>소량씩 자주 볶아 언제나 신선한 원두만 내놓습니다.</p>
+        </div>
+        <div class="card">
+          <div class="num">Hand Drip</div>
+          <h3>핸드드립 전문</h3>
+          <p>원두의 향과 단맛이 살아나도록 한 잔씩 천천히 내립니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="beans">
+    <div class="wrap">
+      <div class="eyebrow">BEANS</div>
+      <h2>원두 판매</h2>
+      <p class="lead">주문하시면 볶은 날짜를 적어 보내드립니다. (아래 원두와 가격은 예시입니다)</p>
+      <ul class="beans">
+        <li>
+          <div><div class="name">모코 블렌드</div><div class="note">고소함 · 초콜릿 · 묵직한 바디</div></div>
+          <div class="price">200g ○○,○○○원</div>
+        </li>
+        <li>
+          <div><div class="name">에티오피아 예가체프</div><div class="note">꽃향 · 레몬 · 밝은 산미</div></div>
+          <div class="price">200g ○○,○○○원</div>
+        </li>
+        <li>
+          <div><div class="name">콜롬비아 수프리모</div><div class="note">캐러멜 · 견과 · 균형감</div></div>
+          <div class="price">200g ○○,○○○원</div>
+        </li>
+      </ul>
+      <div class="notice">원두 주문과 분쇄도 문의는 카카오톡 채널 1:1 채팅으로 해주세요.</div>
+    </div>
+  </section>
+
+  <section class="info">
+    <div class="wrap">
+      <div class="eyebrow">VISIT</div>
+      <h2>오시는 길</h2>
+      <p class="lead">편하게 들러 한 잔 하고 가세요.</p>
+      <dl>
+        <dt>주소</dt><dd>(매장 주소 입력)</dd>
+        <dt>영업시간</dt><dd>(예: 매일 10:00 – 21:00)</dd>
+        <dt>휴무</dt><dd>(휴무일 입력)</dd>
+        <dt>전화</dt><dd>(전화번호 입력)</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 모코커피 · Roastery Cafe
+</footer>
+
+</body>
+</html>
